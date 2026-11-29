@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Sailboat Race Adventure",
+  "date": "2026-11-28",
+  "slug": "storybook-2026-11-28-sailboat-race-adventure",
+  "truck": "police",
+  "plot": "Sailboat Race Day at Sunny Harbor: Colin's bright orange police pickup truck on harbor patrol, Maddy, Bolt, Delia the dolphin, Ollie the otter, and Penny the puffin untangle the sail rope, coax back the breeze, clear a driftwood log, and rescue shy baby seal Bobo before a photo-finish tie",
+  "cover": "books/storybook-2026-11-28-sailboat-race-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Science Fair Adventure",
+  "date": "2026-11-28",
+  "slug": "storybook-2026-11-28-science-fair-adventure",
+  "truck": "dump",
+  "plot": "Science Fair Day in Sunny Meadow: Colin's big orange dump truck hauls the experiments while Maddy, Bolt, Buzzy the bee, Daisy the duckling, Hazel the hedgehog, and Ollie the owl tame a fizzy volcano, chase wind-blown cards, rescue a balloon rocket from the oak, and help shy firefly Pip glow",
+  "cover": "books/storybook-2026-11-28-science-fair-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Christmas Tree Adventure",
   "date": "2026-11-27",
   "slug": "storybook-2026-11-27-christmas-tree-adventure",
