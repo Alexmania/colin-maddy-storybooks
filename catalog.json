@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Pirate Ship Adventure",
+  "date": "2026-11-29",
+  "slug": "storybook-2026-11-29-pirate-ship-adventure",
+  "truck": "firefighting",
+  "plot": "Pirate Ship Day at Sunny Harbor: Colin's bright orange firefighting pickup truck sails aboard the Jolly Dolphin with Maddy, Bolt, Captain Coral the pirate cat, Percy the parrot, Shelly the sea turtle, and Bingo the baby beluga; they untangle the sail, wake a napping whale, refill the water barrel, follow Bolt's glowing horn to Giggle Island, and dig up a chest of shiny shells and a golden picnic",
+  "cover": "books/storybook-2026-11-29-pirate-ship-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Treehouse Adventure",
+  "date": "2026-11-29",
+  "slug": "storybook-2026-11-29-treehouse-adventure",
+  "truck": "crane",
+  "plot": "Treehouse Day in the garden: Colin's big orange crane truck lifts the floor, walls, and roof into the big old oak with Maddy, Bolt, Chip the chipmunk, Pippa the bluebird, Bruno the bear cub, and Tilly the turtle; they fix a wobbly ladder rung, tighten a sagging rope bridge, gently wake sleepy owl Oliver, weather a rain shower, and picnic under a rainbow",
+  "cover": "books/storybook-2026-11-29-treehouse-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Sailboat Race Adventure",
   "date": "2026-11-28",
   "slug": "storybook-2026-11-28-sailboat-race-adventure",
