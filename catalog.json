@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Toy Workshop Adventure",
+  "date": "2026-11-30",
+  "slug": "storybook-2026-11-30-toy-workshop-adventure",
+  "truck": "police",
+  "plot": "Toy Workshop Day: Colin's bright orange police pickup truck patrols the coziest toy workshop with Maddy, Bolt, Tilly the turtle, Ollie the owl, and their animal friends; they fix a jammed toy-making machine, find the wind-up train's lost key, clean a paint spill, repair Wobbles the wind-up robot and a wobbly train track, then lead a grand toy parade",
+  "cover": "books/storybook-2026-11-30-toy-workshop-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Donut Shop Adventure",
+  "date": "2026-11-30",
+  "slug": "storybook-2026-11-30-donut-shop-adventure",
+  "truck": "cement mixer",
+  "plot": "Donut Shop Day in the meadow: Colin's big orange cement mixer truck stirs the giant bowl of pink-and-purple donut glaze with Maddy, Bolt, Milo the mouse baker, Daisy the duckling, Rosie the rabbit, and their animal friends; they unjam the mixer, tame the rising dough, rescue the wind-scattered sprinkles, fix a wobbly delivery cart, and march in a donut parade",
+  "cover": "books/storybook-2026-11-30-donut-shop-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Pirate Ship Adventure",
   "date": "2026-11-29",
   "slug": "storybook-2026-11-29-pirate-ship-adventure",
