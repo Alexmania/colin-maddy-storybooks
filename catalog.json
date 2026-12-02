@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Reindeer Adventure",
+  "date": "2026-12-01",
+  "slug": "storybook-2026-12-01-reindeer-adventure",
+  "truck": "firefighting",
+  "plot": "Reindeer Day: Colin's bright orange firefighting pickup truck follows a sparkling star trail through the snowy pine forest with Maddy, Bolt, Bella, and Rudy the lost young reindeer; they cross a wobbly bridge with Ollie the owl, relight a frozen lantern, find a secret bunny path with Hazel the hare, warm up with Pip the penguin, and reunite Rudy with his herd in time for the Winter Starlight Parade",
+  "cover": "books/storybook-2026-12-01-reindeer-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Wreath Adventure",
+  "date": "2026-12-01",
+  "slug": "storybook-2026-12-01-wreath-adventure",
+  "truck": "dump",
+  "plot": "Wreath Day: Colin's big orange dump truck hauls branches, pinecones, and berries for the biggest holiday wreath for the Winter Lights celebration with Maddy, Bolt, Bella, Ruby the cardinal, Chip the chipmunk, Rosie the rabbit, and Blue the bluebird; they rescue wind-scattered berries, fish the berry basket out of the creek, chase a runaway ribbon spool, and lift the wreath onto the great oak",
+  "cover": "books/storybook-2026-12-01-wreath-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Toy Workshop Adventure",
   "date": "2026-11-30",
   "slug": "storybook-2026-11-30-toy-workshop-adventure",
