@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Ice Sculpture Festival",
+  "date": "2026-12-02",
+  "slug": "storybook-2026-12-02-ice-sculpture-festival",
+  "truck": "police",
+  "plot": "Ice Sculpture Festival Day: Colin's bright orange police pickup truck helps Pip the penguin, Fern the arctic fox kit, and Ollie the snowy owl fix the stuck wing of the giant ice swan, dig out the buried festival lanterns, find Poppy's lost ice skate, smooth the bumpy ice slide, and rescue the wind-blown banner in time for the sunset festival",
+  "cover": "books/storybook-2026-12-02-ice-sculpture-festival/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Coral Reef Adventure",
+  "date": "2026-12-02",
+  "slug": "storybook-2026-12-02-coral-reef-adventure",
+  "truck": "excavator",
+  "plot": "Coral Reef Day: Colin's big orange excavator lifts the fallen coral arch and a heavy rock with Maddy, Bolt, Bella, Shelly the hermit crab, Sammy the seahorse, and Bubbles the baby octopus; they dig out the buried glow shells, find Sammy's twirly shell home, rescue a baby clownfish from the seaweed, and build a tide-pool wall before the tide comes in",
+  "cover": "books/storybook-2026-12-02-coral-reef-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Reindeer Adventure",
   "date": "2026-12-01",
   "slug": "storybook-2026-12-01-reindeer-adventure",
