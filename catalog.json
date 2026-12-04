@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Winter Carnival Adventure",
+  "date": "2026-12-03",
+  "slug": "storybook-2026-12-03-winter-carnival-adventure",
+  "truck": "firefighting",
+  "plot": "Winter Carnival Day: Colin's bright orange firefighting pickup truck helps Pippa the penguin chick, Bruno the baby polar bear, Frost the arctic fox kit, and Sage the snowy owl build the ice slide, hang the lantern strings, rescue the runaway cocoa cart, warm the frozen ticket booth, and set up the snowball toss and giant snowman in time for the lantern parade",
+  "cover": "books/storybook-2026-12-03-winter-carnival-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Tugboat Adventure",
+  "date": "2026-12-03",
+  "slug": "storybook-2026-12-03-tugboat-adventure",
+  "truck": "crane",
+  "plot": "Harbor Day: Colin's big orange crane truck helps Little Toot the tugboat, Sammy the seal pup, Dottie the dolphin, Percy the pelican, Otto the baby otter, and Cleo the crab lift the heavy cargo crates, free the stuck anchor, untangle the big rope, and find the lost buoy to guide the big ship into Sunny Cove",
+  "cover": "books/storybook-2026-12-03-tugboat-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Ice Sculpture Festival",
   "date": "2026-12-02",
   "slug": "storybook-2026-12-02-ice-sculpture-festival",
