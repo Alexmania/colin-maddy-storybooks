@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Planetarium Adventure",
+  "date": "2026-12-04",
+  "slug": "storybook-2026-12-04-planetarium-adventure",
+  "truck": "police",
+  "plot": "Star Show night at the planetarium: Colin's bright orange police pickup truck helps a little lost comet named Comet find his way home across the planetarium sky, past the Moon Dome, Mars Mountain, and Saturn's Rings, with Professor Hoot the owl astronomer, Luna the little bat, Twinkle the firefly, and Milo the mouse ticket-taker; the Star Show lights up and the family has a stargazing picnic",
+  "cover": "books/storybook-2026-12-04-planetarium-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Orchestra Adventure",
+  "date": "2026-12-04",
+  "slug": "storybook-2026-12-04-orchestra-adventure",
+  "truck": "dump",
+  "plot": "The town orchestra's Big Winter Concert: the instruments have gone quiet and the conductor's baton is missing; Colin's big orange dump truck hauls the giant bass drum, music stands, and shiny jingle bells while Felix the violin-playing fox, Bruno the drumming bear, Pippa the flute-playing bluebird, and Squeaky the triangle-playing squirrel find the baton and put on the concert; the whole town dances, family tuck-in",
+  "cover": "books/storybook-2026-12-04-orchestra-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Winter Carnival Adventure",
   "date": "2026-12-03",
   "slug": "storybook-2026-12-03-winter-carnival-adventure",
