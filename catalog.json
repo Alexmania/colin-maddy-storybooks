@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Magic Show Adventure",
+  "date": "2026-12-05",
+  "slug": "storybook-2026-12-05-magic-show-adventure",
+  "truck": "firefighting",
+  "plot": "A traveling magic show comes to Maple Park, but magician Marlo's star wand goes missing before the big finale and the sparkly finale lights will not glow; Colin's bright orange firefighting pickup truck (ladder and water hose) helps with the search and a runaway puff of stage smoke, while Maddy, Bolt, Snowball the show rabbit, Caw the clever crow, Nibbles the tiny mouse, and Ollie the sleepy owl track the wand from the oak tree to the pond; the wand is found, the finale sparkles, family tuck-in",
+  "cover": "books/storybook-2026-12-05-magic-show-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Playground Build Adventure",
+  "date": "2026-12-05",
+  "slug": "storybook-2026-12-05-playground-build-adventure",
+  "truck": "excavator",
+  "plot": "The old playground at Maple Park needs a brand-new slide, swings, and climbing tower before Opening Day; Colin's bright orange excavator (with a dump truck hauling sand) and Maddy, Bolt, Bramble the beaver, Squeaky the squirrel, Pip the rabbit, and a mama duck with ducklings take down the wobbly old slide, move the big sand pile, find the missing swing bolt, and wait out the rain clouds; Opening Day celebration, kids first down the slide, family picnic",
+  "cover": "books/storybook-2026-12-05-playground-build-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Planetarium Adventure",
   "date": "2026-12-04",
   "slug": "storybook-2026-12-04-planetarium-adventure",
