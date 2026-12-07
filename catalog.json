@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Safari Adventure",
+  "date": "2026-12-06",
+  "slug": "storybook-2026-12-06-safari-adventure",
+  "truck": "police",
+  "plot": "On Safari Day, Colin's bright orange police pickup truck patrols the sunny savanna with Maddy, Bolt, Bella, Gigi the giraffe, Temba the elephant, Zuri the zebra, Leo the lion cub, Momo the meerkat, and Osa the ostrich; they help shy zebra Zuri cross a wobbly log bridge to the water hole, find lion cub Leo's lost ball, then share a picnic and a sunset parade before tuck-in",
+  "cover": "books/storybook-2026-12-06-safari-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Space Station Adventure",
+  "date": "2026-12-06",
+  "slug": "storybook-2026-12-06-space-station-adventure",
+  "truck": "crane",
+  "plot": "On Rocket Launch Day, Colin's big orange crane truck lifts the rocket's nose cone and fixes the launch tower, then the kids fly to the space station and help moon mouse Luna relight her dim star lanterns by dusting the solar panel with Bolt and sleepy owl Willa, ending with a floating picnic, stargazing, and tuck-in",
+  "cover": "books/storybook-2026-12-06-space-station-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Magic Show Adventure",
   "date": "2026-12-05",
   "slug": "storybook-2026-12-05-magic-show-adventure",
