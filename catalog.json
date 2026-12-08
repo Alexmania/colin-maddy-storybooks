@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Cupcake Bake-Off Adventure",
+  "date": "2026-12-07",
+  "slug": "storybook-2026-12-07-cupcake-bake-off-adventure",
+  "truck": "firefighting",
+  "plot": "On Cupcake Bake-Off Day, Colin's bright orange firefighting pickup truck helps Maddy, Bolt, Milo the mouse baker, Daisy the duckling, Hazel the hedgehog, and Ollie the owl fix the jammed mixer, rescue the wind-scattered sprinkles, unclog the frosting fountain, and steady the wobbly cupcake tower with shy baby deer Dara, ending in a cupcake parade, picnic, and tuck-in",
+  "cover": "books/storybook-2026-12-07-cupcake-bake-off-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Fairy Garden Adventure",
+  "date": "2026-12-07",
+  "slug": "storybook-2026-12-07-fairy-garden-adventure",
+  "truck": "dump",
+  "plot": "On Fairy Garden Day, Colin's big orange dump truck hauls leaves from the fairy garden gate with Maddy, Bolt, Fern and Poppy the fairies, Twinkle the firefly, Buzzy the bumblebee, Sammy the squirrel, and Tilly the turtle, and they find three missing glow-dewdrops to relight the fairy lantern, ending in a fairy-light dance, picnic, and tuck-in",
+  "cover": "books/storybook-2026-12-07-fairy-garden-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Safari Adventure",
   "date": "2026-12-06",
   "slug": "storybook-2026-12-06-safari-adventure",
