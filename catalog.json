@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Christmas Market Adventure",
+  "date": "2026-12-08",
+  "slug": "storybook-2026-12-08-christmas-market-adventure",
+  "truck": "police",
+  "plot": "On Christmas Market Day, Colin's bright orange police pickup truck helps Maddy, Bolt, Bella, Nutmeg the squirrel, Holly the hedgehog, Bram the bear cub, and Wren the bluebird gather wind-scattered ornaments, place the cocoa kettle, free Bram's stuck sled, untangle the chestnut garland, help shy Wren sing, and find the buried tree-light plug, ending in a twinkling market celebration and tuck-in",
+  "cover": "books/storybook-2026-12-08-christmas-market-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Mermaid Lagoon Adventure",
+  "date": "2026-12-08",
+  "slug": "storybook-2026-12-08-mermaid-lagoon-adventure",
+  "truck": "excavator",
+  "plot": "On Mermaid Lagoon Day, Colin's big orange excavator digs a sparkly shell-lined channel through the sandbar with Maddy, Bolt, Bella, Marina the mermaid, Splash the dolphin, Pebble the crab, and Starla the starfish so the baby fish can swim home before the tide returns, ending in a sunset picnic and tuck-in",
+  "cover": "books/storybook-2026-12-08-mermaid-lagoon-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Cupcake Bake-Off Adventure",
   "date": "2026-12-07",
   "slug": "storybook-2026-12-07-cupcake-bake-off-adventure",
