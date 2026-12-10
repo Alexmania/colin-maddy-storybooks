@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Cozy Bookshop Adventure",
+  "date": "2026-12-09",
+  "slug": "storybook-2026-12-09-cozy-bookshop-adventure",
+  "truck": "firefighting",
+  "plot": "On Storytime Day, Colin's bright orange firefighting pickup truck helps Maddy, Bolt, Bella, Willa the owl, Theo the mouse, Juniper the cat, and Finn the fox cub melt the icy bookshop steps, shelve new books, catch fluttering bookmarks, steady the tall shelf, build a cushion nook, and untangle star lights so shy Finn can read aloud at sunset storytime",
+  "cover": "books/storybook-2026-12-09-cozy-bookshop-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Snowy Creek Bridge Adventure",
+  "date": "2026-12-09",
+  "slug": "storybook-2026-12-09-snowy-creek-bridge-adventure",
+  "truck": "crane",
+  "plot": "On Snowy Creek Picnic Day, Colin's big orange crane truck lifts planks, beams, and railings while Maddy, Bolt, Bella, Benny the beaver, Lola the otter, Sage the fawn, and Otto the owl measure, guide, and peg a brand-new bridge across the creek, ending in a first-crossing parade, sledding, and a picnic",
+  "cover": "books/storybook-2026-12-09-snowy-creek-bridge-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Christmas Market Adventure",
   "date": "2026-12-08",
   "slug": "storybook-2026-12-08-christmas-market-adventure",
