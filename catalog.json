@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Tree Farm Adventure",
+  "date": "2026-12-10",
+  "slug": "storybook-2026-12-10-tree-farm-adventure",
+  "truck": "police",
+  "plot": "On Tree Farm Day, Colin's bright orange police pickup truck helps Maddy, Bolt, Bella, Mabel the moose calf, Pippa the porcupine, and Chickpea the chickadee choose the perfect pine for the woodland clearing celebration, ease it onto a sled with the winch, direct a parade of animal sleds safely down the snowy lane, and decorate the tree under twinkling lights",
+  "cover": "books/storybook-2026-12-10-tree-farm-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Ice Castle Adventure",
+  "date": "2026-12-10",
+  "slug": "storybook-2026-12-10-ice-castle-adventure",
+  "truck": "cement mixer",
+  "plot": "On Ice Castle Day beside a frozen sparkly lake, Colin's big orange cement mixer truck churns sparkly snow-mix while Maddy, Bolt, Bella, Pippin the penguin chick, Suki the seal pup, and Frost the arctic fox build a glittering ice castle with two towers, a slide, and tinkling icicle chimes for the winter animals' ball",
+  "cover": "books/storybook-2026-12-10-ice-castle-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Cozy Bookshop Adventure",
   "date": "2026-12-09",
   "slug": "storybook-2026-12-09-cozy-bookshop-adventure",
