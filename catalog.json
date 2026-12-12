@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Snowy Post Office Adventure",
+  "date": "2026-12-11",
+  "slug": "storybook-2026-12-11-snowy-post-office-adventure",
+  "truck": "firefighting",
+  "plot": "On Card Day at the snowy village post office, Colin's bright orange firefighting pickup truck helps Maddy, Bolt, Bella, Gus the goose, Clover the bunny, Rocco the raccoon, and Ember the fox kit sort the mail, thaw the frozen mailbox, free a stuck parcel, and deliver cards across the icy bridge, up the snowy hill, and to shy Mr. Mole's burrow before the winter celebration",
+  "cover": "books/storybook-2026-12-11-snowy-post-office-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Weather Station Adventure",
+  "date": "2026-12-11",
+  "slug": "storybook-2026-12-11-weather-station-adventure",
+  "truck": "dump",
+  "plot": "On Weather Station Day, Colin's big orange dump truck hauls gravel and timber up the green hill while Maddy, Bolt, Bella, Juno the owl, Breeze the swift, Nimbus the lamb, and Flint the goat build a hilltop weather station with a thermometer, rain gauge, windsock, and spinning anemometer, then shelter under the truck bed when their first forecast comes true",
+  "cover": "books/storybook-2026-12-11-weather-station-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Tree Farm Adventure",
   "date": "2026-12-10",
   "slug": "storybook-2026-12-10-tree-farm-adventure",
