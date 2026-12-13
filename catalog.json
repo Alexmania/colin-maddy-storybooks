@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Comet Night Adventure",
+  "date": "2026-12-12",
+  "slug": "storybook-2026-12-12-comet-night-adventure",
+  "truck": "police",
+  "plot": "On Comet Night, Colin's bright orange police pickup truck leads Maddy, Bolt, Bella, Willa the bat, Theo the mouse, Luna the moth, and shy Fern the hedgehog up Starlight Hill, across the muddy path, past a wobbly telescope and a runaway star chart, to watch a brilliant comet streak across the sky and make wishes together",
+  "cover": "books/storybook-2026-12-12-comet-night-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Recycling Day Adventure",
+  "date": "2026-12-12",
+  "slug": "storybook-2026-12-12-recycling-day-adventure",
+  "truck": "excavator",
+  "plot": "On Recycling Day, Colin's big orange excavator helps Maddy, Bolt, Bella, Maple the squirrel, Juniper the goat, Tansy the turtle, and Pico the pigeon sort the recycling yard, catch wind-blown paper, roll a giant tire, build Pico a pink-roofed birdhouse from old planks, and turn leftover tires and wood into a brand new playground",
+  "cover": "books/storybook-2026-12-12-recycling-day-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Snowy Post Office Adventure",
   "date": "2026-12-11",
   "slug": "storybook-2026-12-11-snowy-post-office-adventure",
