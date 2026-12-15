@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Bubble Festival Adventure",
+  "date": "2026-12-13",
+  "slug": "storybook-2026-12-13-bubble-festival-adventure",
+  "truck": "firefighting",
+  "plot": "At the Bubble Festival, Colin's bright orange firefighting pickup truck helps Maddy, Bolt, Bella, Poppy the duckling, Milo the kitten, and Willa the owl refill the giant bubble machine, steady the bubble arch, rescue Milo from a house-sized bubble, and lead the Great Bubble Parade",
+  "cover": "books/storybook-2026-12-13-bubble-festival-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Noodle Festival Adventure",
+  "date": "2026-12-13",
+  "slug": "storybook-2026-12-13-noodle-festival-adventure",
+  "truck": "crane",
+  "plot": "At the Noodle Festival, Colin's big orange crane truck helps Maddy, Bolt, Bella, Nori the panda, Pippa the piglet, and Chef Bruno the bear lift the biggest pot, raise the noodle banner, catch a runaway noodle cart, and build the Great Noodle Tower",
+  "cover": "books/storybook-2026-12-13-noodle-festival-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Comet Night Adventure",
   "date": "2026-12-12",
   "slug": "storybook-2026-12-12-comet-night-adventure",
