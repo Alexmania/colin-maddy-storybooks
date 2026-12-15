@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Elf Workshop Adventure",
+  "date": "2026-12-14",
+  "slug": "storybook-2026-12-14-elf-workshop-adventure",
+  "truck": "police",
+  "plot": "On Elf Workshop Day, Colin's bright orange police pickup truck helps Maddy, Bolt, Bella, Pip the elf, Holly the hedgehog, and Nutmeg the squirrel fix the toy train bridge, gather the scattered painted stars, paint and wrap the toys, steady the leaning gift tower, and lead the Workshop Lights Parade",
+  "cover": "books/storybook-2026-12-14-elf-workshop-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Penguin Parade Adventure",
+  "date": "2026-12-14",
+  "slug": "storybook-2026-12-14-penguin-parade-adventure",
+  "truck": "dump",
+  "plot": "On Penguin Parade Day, Colin's big orange dump truck helps Maddy, Bolt, Bella, Pippin the penguin chick, Waddles the penguin, and Lumi the seal pup fill the cracked parade path with snow, build the grand slide hill, find the missing parade drum, rescue the banner, and lead the Penguin Parade",
+  "cover": "books/storybook-2026-12-14-penguin-parade-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Bubble Festival Adventure",
   "date": "2026-12-13",
   "slug": "storybook-2026-12-13-bubble-festival-adventure",
