@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Ice Fishing Adventure",
+  "date": "2026-12-15",
+  "slug": "storybook-2026-12-15-ice-fishing-adventure",
+  "truck": "firefighting",
+  "plot": "On Ice Fishing Day, Colin's bright orange firefighting pickup truck helps Maddy, Bolt, Bella, Otto the otter, Fern the fox kit, and Milo the mink sand the slippery path, melt the frozen hut door, untangle the fishing lines, rescue Maddy's scarf from a pine tree, and meet Finn the tiny fish and Old Splash the friendly trout",
+  "cover": "books/storybook-2026-12-15-ice-fishing-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Hot Spring Adventure",
+  "date": "2026-12-15",
+  "slug": "storybook-2026-12-15-hot-spring-adventure",
+  "truck": "cement mixer",
+  "plot": "On Hot Spring Day, Colin's big orange cement mixer truck helps Maddy, Bolt, Bella, Coco the capybara, Momo the monkey, and Alba the alpaca pour a sparkly stepping-stone path, build cozy soaking pools with pink and purple pebbles, rescue the towels from a pine tree, and make a special shallow pool for baby Clover",
+  "cover": "books/storybook-2026-12-15-hot-spring-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Elf Workshop Adventure",
   "date": "2026-12-14",
   "slug": "storybook-2026-12-14-elf-workshop-adventure",
