@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Winter Bird Feeder Adventure",
+  "date": "2026-12-16",
+  "slug": "storybook-2026-12-16-winter-bird-feeder-adventure",
+  "truck": "police",
+  "plot": "On Winter Bird Feeder Day, Colin's bright orange police pickup truck helps Maddy, Bolt, Bella, Ruby the cardinal, Chickpea the chickadee, Junco, shy Wren, and Nutmeg the squirrel clear the snowy path, fill the feeders, rescue scattered seeds, build Wren a tiny feeder, and enjoy a bird thank-you concert",
+  "cover": "books/storybook-2026-12-16-winter-bird-feeder-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Pottery Clay Adventure",
+  "date": "2026-12-16",
+  "slug": "storybook-2026-12-16-pottery-clay-adventure",
+  "truck": "excavator",
+  "plot": "On Pottery Day, Colin's big orange excavator digs smooth clay for Maddy, Bolt, Bella, Pru the potter pig, Milo the mole, and Dilly the duckling; they clean the clay, spin pots on pottery wheels, paint them pink, purple, and orange, and bake them in the kiln",
+  "cover": "books/storybook-2026-12-16-pottery-clay-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Ice Fishing Adventure",
   "date": "2026-12-15",
   "slug": "storybook-2026-12-15-ice-fishing-adventure",
