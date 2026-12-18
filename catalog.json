@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Cozy Quilt Adventure",
+  "date": "2026-12-17",
+  "slug": "storybook-2026-12-17-cozy-quilt-adventure",
+  "truck": "firefighting",
+  "plot": "On Cozy Quilt Day, Colin's bright orange firefighting pickup truck helps Maddy, Bolt, Bella, Clover the lamb, Thistle the hedgehog, Marigold the hen, and Hoot the owl thaw the barn door, catch fluttering fabric squares, untangle Thistle from the thread, sew a giant friendship quilt, and snuggle under it for cocoa and stories",
+  "cover": "books/storybook-2026-12-17-cozy-quilt-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Ice Cave Adventure",
+  "date": "2026-12-17",
+  "slug": "storybook-2026-12-17-ice-cave-adventure",
+  "truck": "crane",
+  "plot": "On Ice Cave Day, Colin's big orange crane truck helps Maddy, Bolt, Bella, Nixie the snowshoe hare, Boulder the mountain goat, and Echo the bat lift the fallen icicle gate, bridge the cave stream, untangle the crystal chimes, slide to the crystal garden, and picnic under lanterns hung from the crane boom",
+  "cover": "books/storybook-2026-12-17-ice-cave-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Winter Bird Feeder Adventure",
   "date": "2026-12-16",
   "slug": "storybook-2026-12-16-winter-bird-feeder-adventure",
