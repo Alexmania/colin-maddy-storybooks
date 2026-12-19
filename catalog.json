@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Snowshoe Trail Adventure",
+  "date": "2026-12-18",
+  "slug": "storybook-2026-12-18-snowshoe-trail-adventure",
+  "truck": "police",
+  "plot": "On Snowshoe Trail Day, Colin's bright orange police pickup truck helps Maddy, Bolt, Bella, Willow the fawn, Niko the chickadee, and Marty the pine marten dig out buried trail markers, bridge a frozen creek, winch a fallen pine aside, and stomp a zigzag snowshoe trail all the way to Sunset Lookout",
+  "cover": "books/storybook-2026-12-18-snowshoe-trail-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Gingerbread Village Build Adventure",
+  "date": "2026-12-18",
+  "slug": "storybook-2026-12-18-gingerbread-village-build-adventure",
+  "truck": "dump",
+  "plot": "On Gingerbread Village Day, Colin's big orange dump truck helps Maddy, Bolt, Bella, Cinnamon the squirrel, Toffee the puppy, and Peppermint the kitten haul gumdrops and candy canes, build cookie houses, bridge the icing river, and light up a whole gingerbread village with a peppermint wishing well",
+  "cover": "books/storybook-2026-12-18-gingerbread-village-build-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Cozy Quilt Adventure",
   "date": "2026-12-17",
   "slug": "storybook-2026-12-17-cozy-quilt-adventure",
