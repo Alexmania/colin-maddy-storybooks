@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Nutcracker Ballet Adventure",
+  "date": "2026-12-19",
+  "slug": "storybook-2026-12-19-nutcracker-ballet-adventure",
+  "truck": "firefighting",
+  "plot": "On Nutcracker Ballet Day, Colin's bright orange firefighting pickup truck helps Maddy, Bolt, Bella, Odette the swan, Pirouette the kitten, and Bruno the bear cub raise the stuck curtain, frost the stage forest, hang the star curtain, and dance the grand ballet finale",
+  "cover": "books/storybook-2026-12-19-nutcracker-ballet-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Winter Solstice Adventure",
+  "date": "2026-12-19",
+  "slug": "storybook-2026-12-19-winter-solstice-adventure",
+  "truck": "excavator",
+  "plot": "On Winter Solstice Day, Colin's big orange excavator helps Maddy, Bolt, Bella, Alba the alpaca, Nocturne the owl, and Frost the fox kit clear the hilltop, build a solstice stone circle with a lantern path, celebrate the longest night, and welcome the returning sun",
+  "cover": "books/storybook-2026-12-19-winter-solstice-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Snowshoe Trail Adventure",
   "date": "2026-12-18",
   "slug": "storybook-2026-12-18-snowshoe-trail-adventure",
