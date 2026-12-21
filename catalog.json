@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Caroling Sleigh Adventure",
+  "date": "2026-12-20",
+  "slug": "storybook-2026-12-20-caroling-sleigh-adventure",
+  "truck": "police",
+  "plot": "On Caroling Sleigh Night, Colin's bright orange police pickup truck helps Maddy, Bolt, Bella, Holly the reindeer, Tinsel the kitten, and Bruno the bear cub free the stuck sleigh, light the lanterns, and sing carols at every house in the snowy village",
+  "cover": "books/storybook-2026-12-20-caroling-sleigh-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Cozy Cabin Build Adventure",
+  "date": "2026-12-20",
+  "slug": "storybook-2026-12-20-cozy-cabin-build-adventure",
+  "truck": "cement mixer",
+  "plot": "On Cabin Building Day, Colin's big orange cement mixer truck helps Maddy, Bolt, Bella, Bramley the beaver, Willa the wren, and Pip the squirrel pour the foundation, stack log walls, build the stone chimney, and finish a cozy cabin for winter story nights",
+  "cover": "books/storybook-2026-12-20-cozy-cabin-build-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Nutcracker Ballet Adventure",
   "date": "2026-12-19",
   "slug": "storybook-2026-12-19-nutcracker-ballet-adventure",
