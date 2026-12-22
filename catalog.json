@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Snow Painting Adventure",
+  "date": "2026-12-21",
+  "slug": "storybook-2026-12-21-snow-painting-adventure",
+  "truck": "firefighting",
+  "plot": "On Snow Painting Day, Colin's bright orange firefighting pickup truck sprays colored water so Maddy, Bolt, Bella, Fern the fox kit, Pippa the porcupine, and Willa the wren can paint a rainbow, a giant fox, and a purple sky across the snowy meadow",
+  "cover": "books/storybook-2026-12-21-snow-painting-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Ice Bridge Adventure",
+  "date": "2026-12-21",
+  "slug": "storybook-2026-12-21-ice-bridge-adventure",
+  "truck": "crane",
+  "plot": "Colin's big orange crane truck lifts giant ice blocks so Maddy, Bolt, Bella, Bruno the bear cub, Holly the reindeer, and Tinsel the kitten can build a sparkling ice bridge across the river to the Winter Lights Celebration",
+  "cover": "books/storybook-2026-12-21-ice-bridge-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Caroling Sleigh Adventure",
   "date": "2026-12-20",
   "slug": "storybook-2026-12-20-caroling-sleigh-adventure",
