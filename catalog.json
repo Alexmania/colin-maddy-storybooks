@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Shadow Puppet Adventure",
+  "date": "2026-12-22",
+  "slug": "storybook-2026-12-22-shadow-puppet-adventure",
+  "truck": "police",
+  "plot": "Colin's bright orange police pickup truck lights the sheet for a shadow puppet show, where Maddy, Bolt, Bella, Sorrel the squirrel, Emmet the frog, and shy Tam the mole perform the brave bunny's flight to the moon",
+  "cover": "books/storybook-2026-12-22-shadow-puppet-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Cloud Bakery Adventure",
+  "date": "2026-12-22",
+  "slug": "storybook-2026-12-22-cloud-bakery-adventure",
+  "truck": "dump",
+  "plot": "Colin's big orange dump truck hauls flour puffs and berries across bouncy cloud bridges so Maddy, Bolt, Bella, Fennel the goat, Rosie the robin, and Biscuit the puppy can bake cloud cakes for the Sky Picnic",
+  "cover": "books/storybook-2026-12-22-cloud-bakery-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Snow Painting Adventure",
   "date": "2026-12-21",
   "slug": "storybook-2026-12-21-snow-painting-adventure",
