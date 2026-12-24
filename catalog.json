@@ -1,5 +1,23 @@
 [
  {
+  "title": "Colin and Maddy's Great Snowy Greenhouse Adventure",
+  "date": "2026-12-23",
+  "slug": "storybook-2026-12-23-snowy-greenhouse-adventure",
+  "truck": "firefighting",
+  "plot": "Colin's bright orange firefighting pickup truck melts the snow from the greenhouse roof with warm mist so Maddy, Bolt, Bella, Milo the mole, Robin, and Hazel the hedgehog can wake the baby seedlings for Winter Bloom Night",
+  "cover": "books/storybook-2026-12-23-snowy-greenhouse-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
+  "title": "Colin and Maddy's Great Snow Maze Adventure",
+  "date": "2026-12-23",
+  "slug": "storybook-2026-12-23-snow-maze-adventure",
+  "truck": "excavator",
+  "plot": "Colin's big orange excavator truck scoops the greatest snow maze in the whole wide winter, with Maddy, Bolt, Bella, Sammy the squirrel, Daisy the duckling, and Tilly the turtle racing to the golden-star ice rink for Winter Games Day",
+  "cover": "books/storybook-2026-12-23-snow-maze-adventure/images/p01.webp",
+  "type": "site"
+ },
+ {
   "title": "Colin and Maddy's Great Shadow Puppet Adventure",
   "date": "2026-12-22",
   "slug": "storybook-2026-12-22-shadow-puppet-adventure",
